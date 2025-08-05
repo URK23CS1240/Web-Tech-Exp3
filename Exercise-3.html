@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GlowUp Beauty Salon</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    body {
+      background: #f5f3f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #6a0dad;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .hero {
+      background: linear-gradient(to right, #e6d5f7, #d4b9ff);
+    }
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+    p, li {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+    ul {
+      list-style-type: square;
+      margin: 20px auto;
+      display: inline-block;
+      text-align: left;
+    }
+    input, select {
+      padding: 10px;
+      margin: 10px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    button, .btn {
+      background: #6a0dad;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 15px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    button:hover, .btn:hover {
+      background: #4b0082;
+    }
+    footer {
+      background: #6a0dad;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    hr {
+      margin: 40px 0;
+      border: none;
+      height: 2px;
+      background: #6a0dad;
+      width: 60%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 15px;
+      margin: 20px auto;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GlowUp Beauty Salon</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#booking">Book</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Home -->
+  <section class="hero" id="home">
+    <h2>Glow like never before ✨</h2>
+    <p>Book your beauty session with us and feel fabulous!</p>
+    <img src="https://tse1.mm.bing.net/th/id/OIP.FwS-PhpnUsReuj0A7iRi9QHaEK?pid=Api&P=0&h=180" alt="Salon Hero Image">
+    <a href="#booking" class="btn">Book an Appointment</a>
+  </section>
+  <hr>
+  <!-- Services -->
+  <section id="services">
+    <h2>💇‍♀️ Our Services</h2>
+    <img src="https://tse1.mm.bing.net/th/id/OIP.HndTq-4K6MrDGld_Ylsl-gHaC6?pid=Api&P=0&h=180" alt="Hair Styling">
+    <ul>
+      <li>Hair Styling & Coloring</li>
+      <li>Facials & Skin Care</li>
+      <li>Manicure & Pedicure</li>
+      <li>Bridal Makeovers</li>
+      <li>Massage Therapy</li>
+    </ul>
+  </section>
+  <hr>
+  <!-- Booking -->
+  <section id="booking">
+    <h2>📅 Book Your Appointment</h2>
+    <form onsubmit="alert('Appointment confirmed! ✨'); return false;">
+      <input type="text" placeholder="Your Name" required><br>
+      <input type="email" placeholder="Your Email" required><br>
+      <input type="tel" placeholder="Phone Number" required><br>
+      <input type="date" required><br>
+      <select required>
+        <option value="">Select Service</option>
+        <option>Hair Styling</option>
+        <option>Facial</option>
+        <option>Massage</option>
+        <option>Bridal</option>
+      </select><br>
+      <button type="submit">Confirm Booking</button>
+    </form>
+  </section>
+  <hr>
+  <!-- About -->
+  <section id="about">
+    <h2>💖 About Us</h2>
+    <p>GlowUp has been helping people feel confident and radiant since 2020. Our team of expert beauticians and stylists is dedicated to bringing out your inner sparkle!</p>
+    <img src="https://tse4.mm.bing.net/th/id/OIP.rxThJ9GPE5gdskiHyd9yHwHaDh?pid=Api&P=0&h=180" alt="About GlowUp">
+  </section>
+  <hr>
+  <!-- Contact -->
+  <section id="contact">
+    <h2>📞 Contact Us</h2>
+    <p><strong>Phone:</strong> +91 98765 43210</p>
+    <p><strong>Email:</strong> hello@glowup.in</p>
+    <p><strong>Address:</strong> 123 Pink Street, Chennai, India</p>
+  </section>
+  <footer>
+    <p>&copy; 2025 GlowUp Salon. All rights reserved.</p>
+  </footer>
+</body>
+</html>
